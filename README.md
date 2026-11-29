@@ -1,4 +1,4 @@
-# GTAVI launcher for macOS
+# PIXR VI for macOS
 
 ## Folder layout
 
